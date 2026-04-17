@@ -8,4 +8,5 @@ import java.util.UUID;
 
 public interface UserRepository extends JpaRepository<User, UUID> {
     public Optional<User> findByEmailOrCpf(String email, String cpf);
+    public Optional<User> findByEmail(String email);
 }
